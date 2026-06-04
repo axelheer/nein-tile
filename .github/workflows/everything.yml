@@ -7,4 +7,4 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v6
     - name: Archive app
-      run: xcodebuild archive -project NeinTile.xcodeproj -scheme NeinTile -destination 'platform=iOS,name=Any iOS Device'
+      run: xcodebuild archive -configuration release -sdk iphoneos -archivePath NeinTile.xcarchive -project NeinTile.xcodeproj -scheme NeinTile
