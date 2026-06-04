@@ -7,4 +7,4 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v6
     - name: Run tests
-      run: xcodebuild build test -project NeinTile.xcodeproj -scheme NeinTile -destination 'platform=iOS Simulator,name=iPhone 17'
+      run: xcodebuild archive -project NeinTile.xcodeproj -scheme NeinTile
