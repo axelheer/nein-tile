@@ -1,10 +1,10 @@
 name: everything
 on: [ push, pull_request ]
 jobs:
-  test:
+  archive:
     runs-on: macos-latest
     steps:
     - name: Checkout repository
       uses: actions/checkout@v6
-    - name: Run tests
-      run: xcodebuild archive -project NeinTile.xcodeproj -scheme NeinTile
+    - name: Archive app
+      run: xcodebuild archive -project NeinTile.xcodeproj -scheme NeinTile -destination 'platform=iOS,name=Any iOS Device'
